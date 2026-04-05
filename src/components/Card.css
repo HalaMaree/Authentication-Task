@@ -1,0 +1,18 @@
+.card-div {
+  border: 2px solid #000000;
+  padding: 20px;
+  border-radius: 10px;
+  width: 500px;
+  height: 400px;
+  background-color: #fff8ec;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.card-div h2 {
+  margin-bottom: 50px;
+  font-size: 40px;
+  color: #333;
+}
