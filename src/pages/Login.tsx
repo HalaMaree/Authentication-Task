@@ -19,7 +19,7 @@ export default function Login() {
     for (let i = 0; i < existingUsersText.length; i++) {
       if (existingUsersText[i].email === email) {
         if (existingUsersText[i].password === password) {
-          const token = Math.random().toString(36);
+          const token = Math.random().toString(36) + "random";
           localStorage.setItem("auth_token", token);
 
           navigate("/profile");
